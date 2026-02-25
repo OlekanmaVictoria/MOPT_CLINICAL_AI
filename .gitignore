@@ -1,0 +1,17 @@
+# virtual env
+venv/
+.venv/
+
+# secrets
+.env
+secrets.toml
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# editor
+.vscode/
+.idea/
